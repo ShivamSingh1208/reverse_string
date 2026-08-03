@@ -1,0 +1,3 @@
+string_num = input("Inter word:")
+reverse = string_num[::-1]
+print(reverse)
